@@ -5,6 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
 	site: "https://janvitu.com",
 	output: "static",
+	compressHTML: true,
 	adapter: netlify(),
 	trailingSlash: "ignore",
 	build: {
